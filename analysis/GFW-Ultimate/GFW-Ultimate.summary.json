@@ -5,7 +5,7 @@
   "sources": [
     {
       "source": "https://raw.githubusercontent.com/gfwlist/gfwlist/master/list.txt",
-      "rules": 4468,
+      "rules": 4494,
       "ok": true
     },
     {
@@ -14,12 +14,12 @@
       "ok": true
     }
   ],
-  "raw_rules": 11849,
-  "deduped_rules": 7588,
-  "output_rules": 7588,
-  "duplicates": 4261,
+  "raw_rules": 11875,
+  "deduped_rules": 7612,
+  "output_rules": 7612,
+  "duplicates": 4263,
   "dropped": 0,
-  "shadowed": 329,
+  "shadowed": 328,
   "low_memory": false,
   "governance_file": "Scripts/rule_governance.yaml",
   "routed_prepend_rules": 0,
